@@ -10,6 +10,11 @@ Leverage AI and other advanced technologies to stay ahead of competitors.
 
 Foster a culture of innovation within the company.
 
+[Resource-Breakdown-Structure.xlsx](https://github.com/user-attachments/files/20530333/Resource-Breakdown-Structure.xlsx)
+[Stakeholder-Register.xlsx](https://github.com/user-attachments/files/20530334/Stakeholder-Register.xlsx)
+[Communications-Management-Plan.xlsx](https://github.com/user-attachments/files/20530332/Communications-Management-Plan.xlsx)
+[Financials-Analysis.xlsx](https://github.com/user-attachments/files/20530335/Financials-Analysis.xlsx)
+
 # Project 1: AI-Powered Inventory Management
 
 The AI-Powered Inventory Management project aims to enhance inventory accuracy and efficiency through advanced AI algorithms. This project requires a multidisciplinary team consisting of Data Scientists, IT Team members, and Inventory Managers. The total resource cost for this initiative is estimated at $525,000, sourced both internally and externally. The project is scheduled to commence in Q1 20XX and conclude by the end of Q2 20XX. A critical dependency for this project is the integration with existing inventory systems, ensuring seamless data flow and process automation. Given its potential impact on operational efficiency, this project is assigned a high priority.
