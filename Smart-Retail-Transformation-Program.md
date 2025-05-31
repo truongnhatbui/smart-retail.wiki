@@ -11,8 +11,11 @@ Leverage AI and other advanced technologies to stay ahead of competitors.
 Foster a culture of innovation within the company.
 
 [Resource-Breakdown-Structure.xlsx](https://github.com/user-attachments/files/20530333/Resource-Breakdown-Structure.xlsx)
+
 [Stakeholder-Register.xlsx](https://github.com/user-attachments/files/20530334/Stakeholder-Register.xlsx)
+
 [Communications-Management-Plan.xlsx](https://github.com/user-attachments/files/20530332/Communications-Management-Plan.xlsx)
+
 [Financials-Analysis.xlsx](https://github.com/user-attachments/files/20530335/Financials-Analysis.xlsx)
 
 # Project 1: AI-Powered Inventory Management
